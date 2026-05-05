@@ -12,23 +12,25 @@
 
 
 // Task 6.
-
-
+let e3 = 3;
+let f3 = 'Hello';
+document.querySelector('.out-6').textContent = e3 + f3;
 // Task 7.
 
 
 // Task 8.
-
-function t8() {    
-    
+let input8 = document.querySelector('.i-8');
+function t8() {  
+    document.querySelector('.out-8').innerHTML = input8.value;
 }
 
 document.querySelector('.b-8').onclick = t8;
 
 // Task 9.
-
+let input9 = document.querySelector('.i-9');
 function t9() {
-    
+    document.querySelector('.out-9').innerHTML = input9.value;
+    input9.value = '';
 }
 
 document.querySelector('.b-9').onclick = t9;
@@ -53,7 +55,9 @@ document.querySelector('.b-11').onclick = t11;
 // Task 12.
 
 function t12() {
-    
+    let LastName = document.querySelector('.i-12-1').value;
+    let FirstName = document.querySelector('.i-12-2').value;
+    document.querySelector('.out-12').textContent = 'Hello ' + LastName + ' ' + FirstName
 }
 
 
@@ -62,6 +66,9 @@ document.querySelector('.b-12').onclick = t12;
 // Task 13.
 
 function t13() {
+    let a = +document.querySelector('.i-13-1').value;
+    let b = +document.querySelector('.i-13-2').value;
+    document.querySelector('.out-13').textContent = a + b;
     
 }
 
@@ -112,16 +119,27 @@ document.querySelector('.b-18').onclick = t18;
 // Task 19.
 
 function t19() {
+    let a = +document.querySelector('.i-19-1').value;
+    let b = +document.querySelector('.i-19-2').value;
+    let out = document.querySelector('.out-19');
+    if (a < 0 && b < 0){
+        out.textContent = a + b;
+    }
+    else{
+        out.textContent = 'Error';
+    }
+    
     
 }
 
 document.querySelector('.b-19').onclick = t19;
 
 // Task 20
-
+let count = 0;
 
 function t20() {
-    
+    count++;
+    document.querySelector('.out-20').textContent = count;
 }
 
 document.querySelector('.b-20').onclick = t20;
